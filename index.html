@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <main class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h1 class="h3 mb-0">Biblioteca</h1>
+      <button id="btnAbrir" class="btn btn-primary">Abrir banco</button>
+    </div>
+
+    <div class="row g-2 mb-2">
+      <div class="col-md-5"><input id="titulo" class="form-control" placeholder="Título"></div>
+      <div class="col-md-4"><input id="autor" class="form-control" placeholder="Autor"></div>
+      <div class="col-md-1"><input id="ano" class="form-control" placeholder="Ano"></div>
+      <div class="col-md-2"><button id="btnCadastrar" class="btn btn-success w-100">Cadastrar</button></div>
+    </div>
+
+    <p id="aviso" class="text-secondary"></p>
+    <p class="small text-muted">Alterações no banco baixam uma cópia atualizada para preservar o arquivo original.</p>
+
+    <table class="table table-striped align-middle bg-white">
+      <thead>
+        <tr><th>#</th><th>Título</th><th>Autor</th><th>Ano</th><th>Situação</th><th></th></tr>
+      </thead>
+      <tbody id="corpoTabela"></tbody>
+    </table>
+  </main>
+
+  <script src="sql-wasm.js"></script>
+  <script src="tabela.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
